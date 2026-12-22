@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" role="img" aria-labelledby="title desc">
+<title id="title">Схема чтения манги</title><desc id="desc">Четыре прямоугольные панели и стрелки, показывающие чтение справа налево.</desc>
+<rect width="900" height="640" fill="#f1e9dd"/><text x="72" y="90" fill="#302a27" font-family="Georgia,serif" font-size="38">READ THE PAGE</text><text x="75" y="126" fill="#8e3537" font-family="Arial,sans-serif" font-size="17" letter-spacing="4">RIGHT TO LEFT</text>
+<g stroke="#2d2926" stroke-width="10" fill="#fffaf2"><rect x="90" y="175" width="330" height="180"/><rect x="455" y="175" width="355" height="180"/><rect x="90" y="385" width="225" height="175"/><rect x="350" y="385" width="460" height="175"/></g>
+<g fill="#e2d4c2" stroke="#2d2926" stroke-width="5"><path d="M505 218Q552 185 620 224Q674 253 639 306Q580 337 525 297Z"/><path d="M145 220Q211 183 274 230Q320 270 265 315Q194 336 150 293Z"/><path d="M392 426Q457 395 515 429Q564 472 516 532Q445 547 402 503Z"/></g>
+<g fill="#2d2926"><circle cx="568" cy="257" r="12"/><circle cx="610" cy="257" r="12"/><path d="M556 282Q586 305 625 281" fill="none" stroke="#2d2926" stroke-width="6"/><path d="M188 265L212 238L235 265L254 238" fill="none" stroke="#2d2926" stroke-width="6"/></g>
+<g fill="none" stroke="#a6373a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M770 150L690 150L710 130M690 150L710 170"/><path d="M410 365L330 365L350 345M330 365L350 385"/><path d="M300 575L220 575L240 555M220 575L240 595"/></g>
+<g fill="#a6373a" font-family="Arial,sans-serif" font-size="20" font-weight="bold"><text x="715" y="145">1</text><text x="360" y="360">2</text><text x="250" y="570">3</text></g>
+</svg>

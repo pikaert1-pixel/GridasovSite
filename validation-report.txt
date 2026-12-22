@@ -1,0 +1,40 @@
+ОТЧЁТ СТАТИЧЕСКОЙ ПРОВЕРКИ ОБНОВЛЁННОЙ ОЧИЩЕННОЙ ВЕРСИИ
+
+HTML-страниц: 6
+Страницы: about.html, collecting.html, index.html, manga.html, materials.html, mini-guide.html
+
+Локальных assets: 11
+  - assets/author-photo.webp (196816 байт)
+  - assets/jojo-collection.webp (254698 байт)
+  - assets/jujutsu-kaisen-cover.jpg (120263 байт)
+  - assets/manga-spread.webp (118660 байт)
+  - assets/reading-guide.mp4 (190463 байт)
+  - assets/reading-guide.vtt (720 байт)
+  - assets/reading-guide.webm (627510 байт)
+  - assets/reading-intro.mp3 (46926 байт)
+  - assets/reading-intro.ogg (52754 байт)
+  - assets/reading-video-poster.png (30398 байт)
+  - assets/weekly-shonen-jump.png (211336 байт)
+
+JS/Java source files: 0
+Inline script tags: 0
+
+Проверено локальных ссылок/ресурсов: 51
+Не найдено локальных файлов: 0
+
+Мультимедиа:
+  assets/reading-guide.mp4: есть
+  assets/reading-guide.webm: есть
+  assets/reading-guide.vtt: есть
+  assets/reading-intro.mp3: есть
+  assets/reading-intro.ogg: есть
+  assets/reading-video-poster.png: есть
+
+about.html: h1=1, table=0, audio=0, video=0, iframe=0
+collecting.html: h1=1, table=2, audio=0, video=0, iframe=0
+index.html: h1=1, table=1, audio=0, video=0, iframe=0
+manga.html: h1=1, table=1, audio=0, video=0, iframe=0
+materials.html: h1=1, table=0, audio=1, video=1, iframe=3
+mini-guide.html: h1=0, table=0, audio=0, video=0, iframe=0
+
+Проверка выполнена локально скриптом. Это не сертификат официального HTML-валидатора Nu HTML Checker.

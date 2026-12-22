@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" role="img" aria-labelledby="title desc">
+<title id="title">Инструменты для хранения манги</title><desc id="desc">Бескислотные защитные обложки, коробка, мягкая ткань и кисть для ухода за книгами.</desc>
+<rect width="900" height="640" fill="#e8ddd0"/><path d="M0 470Q225 420 450 470T900 455V640H0Z" fill="#d6c3ae"/>
+<g stroke="#302a27" stroke-width="9" stroke-linejoin="round">
+ <path d="M110 245L385 190L450 425L170 485Z" fill="#8f3839"/><path d="M385 190L435 205L505 443L450 425Z" fill="#58272a"/><path d="M150 275L370 232L398 335L178 382Z" fill="#f3eadc" stroke-width="6"/>
+ <path d="M510 235L760 250L740 475L490 460Z" fill="#c5a77f"/><path d="M510 235L565 195L810 212L760 250Z" fill="#e5d2b7"/><path d="M565 195L565 230" fill="none"/><path d="M620 205L620 240" fill="none"/>
+ <path d="M210 130L365 105L395 210L240 235Z" fill="#f8f2e8"/><path d="M235 146L345 128L365 193L255 211Z" fill="#e7edf0" stroke-width="4"/><path d="M250 145L370 126L413 280L290 299Z" fill="none" stroke="#81a1a1" stroke-width="6"/>
+</g>
+<g transform="rotate(-20 635 135)"><rect x="560" y="80" width="155" height="35" rx="17" fill="#5b302c"/><path d="M558 97L485 86L450 104L560 113Z" fill="#f0e2d2" stroke="#302a27" stroke-width="5"/><path d="M454 103L410 113M452 98L408 100M456 108L416 125" stroke="#302a27" stroke-width="4"/></g>
+<g fill="#302a27" font-family="Georgia,serif"><text x="100" y="560" font-size="28" letter-spacing="4">CARE / STORE / ENJOY</text></g>
+</svg>

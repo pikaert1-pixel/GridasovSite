@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" role="img" aria-labelledby="title desc">
+<title id="title">Миниатюрная коллекция манги</title><desc id="desc">Несколько стилизованных томов манги на полке, нарисованных в бордовых, кремовых и чёрных тонах.</desc>
+<rect width="900" height="640" fill="#eee5d7"/><circle cx="720" cy="105" r="72" fill="#d5bba0" opacity=".55"/>
+<path d="M85 495H815L790 535H110Z" fill="#5b302c"/><path d="M105 535H795V565H105Z" fill="#2a2523"/>
+<g stroke="#292321" stroke-width="8" stroke-linejoin="round">
+ <path d="M145 228L290 193L309 486L165 510Z" fill="#8c3435"/><path d="M290 193L322 208L338 494L309 486Z" fill="#4f2227"/><path d="M168 255L270 230" fill="none" stroke="#e9d8bd" stroke-width="5"/><path d="M180 292L272 270" fill="none" stroke="#e9d8bd" stroke-width="3"/><path d="M185 420L286 400" fill="none" stroke="#e9d8bd" stroke-width="3"/>
+ <path d="M310 175L438 196L428 491L300 480Z" fill="#d8c8ae"/><path d="M438 196L465 211L455 500L428 491Z" fill="#a99b85"/><path d="M335 235L420 247" fill="none" stroke="#292321" stroke-width="5"/><path d="M330 270L418 282" fill="none" stroke="#292321" stroke-width="3"/><path d="M330 424L410 436" fill="none" stroke="#292321" stroke-width="3"/>
+ <path d="M462 210L584 178L604 488L480 510Z" fill="#343331"/><path d="M584 178L612 193L633 499L604 488Z" fill="#171717"/><path d="M482 258L579 232" fill="none" stroke="#eee5d7" stroke-width="4"/><path d="M490 292L585 267" fill="none" stroke="#eee5d7" stroke-width="3"/><path d="M501 420L594 395" fill="none" stroke="#eee5d7" stroke-width="3"/>
+ <path d="M630 230L748 211L762 486L648 501Z" fill="#b58a66"/><path d="M748 211L777 226L789 495L762 486Z" fill="#77513e"/><path d="M651 276L744 260" fill="none" stroke="#292321" stroke-width="4"/><path d="M656 420L752 405" fill="none" stroke="#292321" stroke-width="3"/>
+</g>
+<g fill="#f3e8d8" stroke="#292321" stroke-width="6"><path d="M205 345Q250 320 278 350L275 380Q244 360 207 384Z"/><path d="M518 330Q548 302 570 327L570 366Q543 344 520 375Z"/></g>
+<g fill="#292321"><circle cx="239" cy="352" r="8"/><circle cx="549" cy="338" r="8"/><path d="M228 376Q242 389 258 370" fill="none" stroke="#292321" stroke-width="5"/><path d="M539 360Q552 373 566 355" fill="none" stroke="#292321" stroke-width="5"/></g>
+<text x="450" y="605" text-anchor="middle" fill="#5b302c" font-family="Georgia,serif" font-size="25" letter-spacing="7">PAPER WORLDS / 01</text>
+</svg>
